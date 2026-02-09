@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual env
+.venv/
+
+# macOS
+.DS_Store
+
+# Training artifacts
+checkpoints/
+.pycache/
